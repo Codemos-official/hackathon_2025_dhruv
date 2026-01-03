@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - TurfBook</title>
+
+  <!-- ✅ CSS MUST BE INSIDE STYLE -->
+  <style>
+
+  /* ===== AUTH PAGE ===== */
+  .auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+    background-image: url("https://images.unsplash.com/photo-1544914379-806667cd9489?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHVyZnxlbnwwfHwwfHx8MA%3D%3D");
+    padding: 2rem;
+  }
+
+  .auth-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .auth-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .auth-header h1 {
+    color: #2e7d32;
+    font-size: 2rem;
+  }
+
+  .auth-header h2 {
+    margin: 0.5rem 0;
+  }
+
+  .auth-form {
+    margin-bottom: 2rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+
+  .form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+
+  .form-group input:focus {
+    outline: none;
+    border-color: #2e7d32;
+  }
+
+  .form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .forgot-password {
+    color: #2e7d32;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  .btn-primary {
+    background: #2e7d32;
+    color: white;
+  }
+
+  .btn-full {
+    width: 100%;
+  }
+
+  .btn-primary:hover {
+    background: #256628;
+  }
+
+  .auth-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+  }
+
+  .auth-footer a {
+    color: #2e7d32;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  </style>
+</head>
+    </script>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>BOOK MY TURF</h1>
+                <h2>Welcome Back!</h2>
+                <p>Login to manage your bookings</p>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Login</button>
+
+                <div id="message" class="message"></div>
+            </form>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+                <p><a href="index.html">← Back to Home</a></p>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
